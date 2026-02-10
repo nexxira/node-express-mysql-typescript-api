@@ -1,27 +1,3 @@
-![Build Status](https://github.com/a7urag/node-express-mysql-typescript-api-boilerplate/workflows/CI/badge.svg)
-[![Contributors][contributors-shield]][contributors-url]
-[![Forks][forks-shield]][forks-url]
-[![Stargazers][stars-shield]][stars-url]
-[![Issues][issues-shield]][issues-url]
-[![LinkedIn][linkedin-shield]][linkedin-url]
-
-
-<br />
-<p align="center">
-  
-  <h2 align="center">NODE EXPRESS TYPESCRIPT boilerplate (+ typeorm)</h2>
-
-  <p align="center">
-    A boilerplate for Node.js web applications.
-    <br />
-    <br />
-    <a href="https://github.com/a7urag/node-express-mysql-typescript-api-boilerplate/issues">Report Bug</a>
-    ·
-    <a href="https://github.com/a7urag/node-express-mysql-typescript-api-boilerplate/issues">Request Feature</a>
-  </p>
-</p>
-<!-- TABLE OF CONTENTS -->
-
 ## Table of Contents
 
 * [About the Project](#about-the-project)
@@ -106,17 +82,3 @@ PS: using `pm2` for production environment
 - [x] Use yarn instead of npm
 - [ ] Move user auth on api request to redis
 - [ ] Add social login support
-
-<!-- MARKDOWN LINKS & IMAGES -->
-<!-- https://www.markdownguide.org/basic-syntax/#reference-style-links -->
-[contributors-shield]: https://img.shields.io/github/contributors/a7urag/node-express-mysql-typescript-api-boilerplate.svg?style=flat-square
-[contributors-url]: https://github.com/a7urag/node-express-mysql-typescript-api-boilerplate/graphs/contributors
-[forks-shield]: https://img.shields.io/github/forks/a7urag/node-express-mysql-typescript-api-boilerplate.svg?style=flat-square
-[forks-url]: https://github.com/a7urag/node-express-mysql-typescript-api-boilerplate/network/members
-[stars-shield]: https://img.shields.io/github/stars/a7urag/node-express-mysql-typescript-api-boilerplate.svg?style=flat-square
-[stars-url]: https://github.com/a7urag/node-express-mysql-typescript-api-boilerplate/stargazers
-[issues-shield]: https://img.shields.io/github/issues/a7urag/node-express-mysql-typescript-api-boilerplate.svg?style=flat-square
-[issues-url]: https://github.com/a7urag/node-express-mysql-typescript-api-boilerplate/issues
-[linkedin-shield]: https://img.shields.io/badge/-LinkedIn-black.svg?style=flat-square&logo=linkedin&colorB=555
-[linkedin-url]: https://www.linkedin.com/in/a7urag/
-[product-screenshot]: images/screenshot.png
